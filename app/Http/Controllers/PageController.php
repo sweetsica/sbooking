@@ -333,6 +333,12 @@ class PageController extends Controller
         }
         if ($tab === 'approval') {
             $listQ->where('trang_thai', 'cho_duyet');
+            // 2026-11-28: user chọn ngày ở form → list "Chờ duyệt" cũng lọc theo ngày đó.
+            //   Trước đây tab approval bỏ qua ?ngay — user picked 18/11 nhưng vẫn thấy lịch
+            //   mọi ngày (bug). Default (ngay rỗng / không hợp lệ) vẫn show tất cả cho_duyet.
+            if ($ngayFilter) {
+                $listQ->whereDate('ngay_dat', $today);
+            }
         } elseif ($tab === 'processing') {
             $listQ->whereDate('ngay_dat', $today)->where(function ($q) {
                 $q->where('trang_thai_khach', 'da_toi')
