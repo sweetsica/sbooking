@@ -7,7 +7,7 @@
  */
 
 return [
-    '59ntn' => [
+    '59ntn-hn' => [
         'gio_hoat_dong' => '8h sáng - 18h tối',
 
         // Bảng tham khảo cho FORM ĐẶT LỊCH PHÒNG KHÁM
@@ -76,7 +76,7 @@ return [
         ],
     ],
 
-    '207nvt' => [
+    '207nvt-hcm' => [
         'gio_hoat_dong' => '8h sáng - 18h tối',
         'phong_kham' => [
             [
