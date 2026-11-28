@@ -18,7 +18,7 @@ class HcmDichVuResetSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHcm = CoSo::where('slug', '207nvt')->firstOrFail();
+        $csHcm = CoSo::where('slug', '207nvt-hcm')->firstOrFail();
         $now = now();
 
         // [ten, thoi_gian_phut, thuoc_nhom, la_dich_vu, [tên phòng thực hiện]]

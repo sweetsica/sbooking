@@ -32,7 +32,7 @@ class HnPhongSyncSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHn = CoSo::where('slug', '59ntn')->firstOrFail();
+        $csHn = CoSo::where('slug', '59ntn-hn')->firstOrFail();
         $now = now();
 
         // 1) Rename (chỉ update nếu tên cũ còn khớp — không đụng nếu đã rename rồi).

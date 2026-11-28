@@ -27,7 +27,7 @@ class HanoiStaffSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHn = CoSo::where('slug', '59ntn')->firstOrFail();
+        $csHn = CoSo::where('slug', '59ntn-hn')->firstOrFail();
 
         $pbSales = PhongBan::where(['co_so_id' => $csHn->id, 'ma' => 'sales'])->firstOrFail();
         $pbTuVan = PhongBan::where(['co_so_id' => $csHn->id, 'ma' => 'tu_van'])->firstOrFail();

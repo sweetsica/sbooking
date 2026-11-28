@@ -55,19 +55,19 @@ class LongevitySeeder extends Seeder
         }
 
         // ---- 4 cơ sở ----
-        $cs59ntn = CoSo::firstOrCreate(['slug' => '59ntn'], [
+        $cs59ntn = CoSo::firstOrCreate(['slug' => '59ntn-hn'], [
             'ten'     => 'Cơ sở 1 - 59 Ngô Thì Nhậm',
             'dia_chi' => '59 Ngô Thì Nhậm, Hai Bà Trưng, Hà Nội',
         ]);
-        $cs207nvt = CoSo::firstOrCreate(['slug' => '207nvt'], [
+        $cs207nvt = CoSo::firstOrCreate(['slug' => '207nvt-hcm'], [
             'ten'     => 'Cơ sở 2 - 207 Nguyễn Văn Thủ',
             'dia_chi' => '207 Nguyễn Văn Thủ, HCM',
         ]);
-        $cslo23tdn = CoSo::firstOrCreate(['slug' => '11-15tdn'], [
+        $cslo23tdn = CoSo::firstOrCreate(['slug' => '1115tdn-dn'], [
             'ten'     => 'Cơ sở 3 - Lô 2+3 KĐT Trần Đăng Ninh',
             'dia_chi' => 'Lô 2+3 KĐT Trần Đăng Ninh',
         ]);
-        $cs137nct = CoSo::firstOrCreate(['slug' => '137nct'], [
+        $cs137nct = CoSo::firstOrCreate(['slug' => '137cnct-hcm'], [
             'ten'     => 'Cơ sở 4 - 137 NCT HCM',
             'dia_chi' => '137 NCT HCM',
         ]);

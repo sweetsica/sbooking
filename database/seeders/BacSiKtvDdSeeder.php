@@ -19,9 +19,9 @@ class BacSiKtvDdSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHn  = CoSo::where('slug', '59ntn')->firstOrFail();
-        $csHcm = CoSo::where('slug', '207nvt')->firstOrFail();
-        $csDn  = CoSo::where('slug', '11-15tdn')->firstOrFail();
+        $csHn  = CoSo::where('slug', '59ntn-hn')->firstOrFail();
+        $csHcm = CoSo::where('slug', '207nvt-hcm')->firstOrFail();
+        $csDn  = CoSo::where('slug', '1115tdn-dn')->firstOrFail();
 
         // Preset field cho từng nhóm.
         $bsThuong = [

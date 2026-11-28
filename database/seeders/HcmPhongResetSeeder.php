@@ -18,7 +18,7 @@ class HcmPhongResetSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHcm = CoSo::where('slug', '207nvt')->firstOrFail();
+        $csHcm = CoSo::where('slug', '207nvt-hcm')->firstOrFail();
         $now = now();
 
         $rows = [

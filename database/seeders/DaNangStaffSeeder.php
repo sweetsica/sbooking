@@ -33,7 +33,7 @@ class DaNangStaffSeeder extends Seeder
     {
         // 1) Cơ sở Đà Nẵng đã tồn tại sẵn với slug '11-15tdn' (Lô 2+3 Trần Đăng Ninh) — reuse, không tạo mới.
         // 2026-08-17: fix slug '11-15tdn' (DB thực tế), trước ghi '23tdn' làm seeder fail firstOrFail.
-        $csDn = CoSo::where('slug', '11-15tdn')->firstOrFail();
+        $csDn = CoSo::where('slug', '1115tdn-dn')->firstOrFail();
 
         // 2) Phòng ban chuẩn cho cơ sở DN (giống 4 cơ sở cũ).
         $phongBanChuan = [

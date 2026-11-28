@@ -47,7 +47,7 @@ class SyncDichVuFromSheetSeeder extends Seeder
 
     public function run(): void
     {
-        $csHn = DB::table('co_so')->where('slug', '59ntn')->first();
+        $csHn = DB::table('co_so')->where('slug', '59ntn-hn')->first();
         if (! $csHn) {
             $this->command?->warn('Không thấy cơ sở 59ntn — bỏ qua.');
             return;

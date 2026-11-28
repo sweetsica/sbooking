@@ -26,7 +26,7 @@ class LichDatMauSeeder extends Seeder
 {
     public function run(): void
     {
-        $coSo = CoSo::where('slug', '59ntn')->firstOrFail();
+        $coSo = CoSo::where('slug', '59ntn-hn')->firstOrFail();
         $ngay = Carbon::today()->toDateString();
 
         // Reset booking cũ của ngày này để chạy lại sạch

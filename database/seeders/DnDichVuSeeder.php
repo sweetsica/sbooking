@@ -34,7 +34,7 @@ class DnDichVuSeeder extends Seeder
 {
     public function run(): void
     {
-        $csDn = CoSo::where('slug', '11-15tdn')->firstOrFail();
+        $csDn = CoSo::where('slug', '1115tdn-dn')->firstOrFail();
         $now = now();
 
         // 1) Rename phòng cũ (chỉ update nếu còn tên cũ).

@@ -24,7 +24,7 @@ class HcmTestFlowSeeder extends Seeder
 {
     public function run(): void
     {
-        $cs = CoSo::where('slug', '207nvt')->firstOrFail();
+        $cs = CoSo::where('slug', '207nvt-hcm')->firstOrFail();
         $pbSales = PhongBan::where(['co_so_id' => $cs->id, 'ma' => 'sales'])->firstOrFail();
         $pbTuVan = PhongBan::where(['co_so_id' => $cs->id, 'ma' => 'tu_van'])->firstOrFail();
 

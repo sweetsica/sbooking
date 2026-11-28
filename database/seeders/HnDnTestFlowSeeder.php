@@ -16,8 +16,8 @@ class HnDnTestFlowSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHn = CoSo::where('slug', '59ntn')->firstOrFail();
-        $csDn = CoSo::where('slug', '11-15tdn')->firstOrFail();
+        $csHn = CoSo::where('slug', '59ntn-hn')->firstOrFail();
+        $csDn = CoSo::where('slug', '1115tdn-dn')->firstOrFail();
 
         $vrNhanVien = VaiTro::where('ma', 'nhan_vien')->firstOrFail();
         $vrVanHanh  = VaiTro::where('ma', 'quan_tri_van_hanh')->firstOrFail();

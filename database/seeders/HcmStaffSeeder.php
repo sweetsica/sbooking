@@ -26,7 +26,7 @@ class HcmStaffSeeder extends Seeder
 {
     public function run(): void
     {
-        $csHcm = CoSo::where('slug', '207nvt')->firstOrFail();
+        $csHcm = CoSo::where('slug', '207nvt-hcm')->firstOrFail();
 
         $pbSales  = PhongBan::where(['co_so_id' => $csHcm->id, 'ma' => 'sales'])->firstOrFail();
         $pbTuVan  = PhongBan::where(['co_so_id' => $csHcm->id, 'ma' => 'tu_van'])->firstOrFail();
